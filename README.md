@@ -1,0 +1,1 @@
+This an spring boot project that uses Jpa and Hibernate for database ,and used spring security for authentication and authorization and it also uses lombok for easing the code it is a backend project and for api information it also uses swagger ui
